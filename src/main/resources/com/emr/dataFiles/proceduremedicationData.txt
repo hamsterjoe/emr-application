@@ -1,0 +1,5 @@
+50.00;2023-06-25;Twice daily;Take with food;Procedure A;Staff A
+25.00;2023-06-26;Once daily;Avoid driving;Procedure B;Staff B
+35.50;2023-06-27;Three times daily;Take before bedtime;Procedure C;Staff C
+20.00;2023-06-28;Four times daily;Take on an empty stomach;Procedure D;Staff D
+15.25;2023-06-29;Once weekly;Avoid alcohol;Procedure E;Staff E

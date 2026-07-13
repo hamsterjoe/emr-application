@@ -1,0 +1,5 @@
+Dr. Smith;500.00;2023-06-25;Equipment A;Illness A;2023-06-20
+Dr. Johnson;250.00;2023-06-26;Equipment B;Illness B;2023-06-22
+Dr. Davis;750.50;2023-06-27;Equipment C;Illness C;2023-06-23
+Dr. Williams;1000.00;2023-06-28;Equipment D;Illness D;2023-06-24
+Dr. Brown;350.25;2023-06-29;Equipment E;Illness E;2023-06-25

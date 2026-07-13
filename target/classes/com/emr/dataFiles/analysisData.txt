@@ -1,0 +1,6 @@
+2023-06-25;MRI Scanner;ID001;positive;TypeA
+2023-06-26;X-ray Machine;ID002;negative;TypeB
+2023-06-27;Blood Analyzer;ID003;positive;TypeA
+2023-06-28;Ultrasound Machine;ID004;positive;TypeC
+2023-06-29;CT Scanner;ID005;negative;TypeB
+2023-06-30;EKG Machine;ID006;negative;TypeC

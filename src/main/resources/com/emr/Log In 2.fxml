@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.emr.LogInController">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" height="406.0" layoutX="-4.0" layoutY="-4.0" stroke="BLACK" strokeType="INSIDE" width="606.0">
+         <fill>
+            <LinearGradient endX="1.0" endY="1.0" startX="1.0" startY="0.057007125890736345">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.1872563362121582" green="0.48480546474456787" blue="0.7631579041481018" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </fill>
+      </Rectangle>
+      <Rectangle arcHeight="90.0" arcWidth="90.0" fill="WHITE" height="400.0" layoutX="-37.0" stroke="WHITE" strokeType="INSIDE" width="337.0" />
+      <Circle fill="#ae8dfc" layoutX="28.0" layoutY="28.0" radius="14.0" stroke="WHITE" strokeType="INSIDE" />
+      <Label layoutX="48.0" layoutY="20.0" prefHeight="17.0" prefWidth="159.0" text="H O S P I T A L O" textFill="#726f6f" />
+      <Label layoutX="28.0" layoutY="96.0" prefHeight="37.0" prefWidth="191.0" text="LOGIN HERE.">
+         <font>
+            <Font name="System Bold" size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="28.0" layoutY="134.0" prefHeight="17.0" prefWidth="237.0" text="Enter your credentials to access the hospital portal" textFill="#797979">
+         <font>
+            <Font size="10.0" />
+         </font>
+      </Label>
+      <TextField fx:id="UserN" layoutX="28.0" layoutY="172.0" onAction="#Log" prefHeight="26.0" prefWidth="230.0" promptText="Username" />
+      <Button fx:id="Login" layoutX="96.0" layoutY="270.0" mnemonicParsing="false" onAction="#Log" prefHeight="28.0" prefWidth="94.0" style="-fx-background-color: #ADD8E6;" text="LOGIN" />
+      <Hyperlink layoutX="80.0" layoutY="323.0" text="Don't have an account yet?">
+         <font>
+            <Font size="11.0" />
+         </font>
+      </Hyperlink>
+      <Label layoutX="40.0" layoutY="339.0" text="Please contact your respective manager to register. :) ">
+         <font>
+            <Font size="9.0" />
+         </font>
+      </Label>
+      <Label layoutX="367.0" layoutY="96.0" text="GOOD TO SEE YOU AGAIN" textFill="WHITE">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="341.0" layoutY="121.0" style="-fx-font-family: bold;" text="WELCOME BACK" textAlignment="CENTER" textFill="#2d2d97">
+         <font>
+            <Font name="System Bold" size="30.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="Img" fitHeight="202.0" fitWidth="220.0" layoutX="350.0" layoutY="153.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@Images/AP%20doctors.png" />
+         </image>
+      </ImageView>
+      <PasswordField fx:id="PassW" layoutX="28.0" layoutY="217.0" onAction="#Log" prefHeight="25.0" prefWidth="230.0" promptText="Password" />
+      <Label fx:id="WrongUP" alignment="CENTER" layoutX="-4.0" layoutY="246.0" prefHeight="17.0" prefWidth="309.0" textFill="RED">
+         <font>
+            <Font size="10.0" />
+         </font>
+      </Label>
+      <Button layoutX="572.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#Close" prefHeight="28.0" prefWidth="28.0" style="-fx-background-color: #ADD8E6;" text="X">
+         <font>
+            <Font name="Berlin Sans FB Bold" size="13.0" />
+         </font>
+      </Button>
+   </children>
+</Pane>

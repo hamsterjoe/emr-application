@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<Pane focusTraversable="true" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.emr.Patient_CreateController">
+   <children>
+      <ScrollPane fitToHeight="true" fitToWidth="true" prefHeight="400.0" prefWidth="600.0">
+         <content>
+            <VBox minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="450.0">
+               <children>
+                  <Pane prefHeight="30.0" prefWidth="570.0">
+                     <children>
+                        <Rectangle arcHeight="5.0" arcWidth="5.0" height="30.0" layoutY="-1.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" width="583.0">
+                           <fill>
+                              <LinearGradient endX="1.0" endY="1.0" startX="0.09047619047619047" startY="1.0">
+                                 <stops>
+                                    <Stop>
+                                       <color>
+                                          <Color red="0.3158503770828247" green="0.7377274036407471" blue="0.8026315569877625" />
+                                       </color>
+                                    </Stop>
+                                    <Stop offset="1.0">
+                                       <color>
+                                          <Color red="0.1882352977991104" green="0.5882353186607361" blue="0.9411764740943909" />
+                                       </color>
+                                    </Stop>
+                                 </stops>
+                              </LinearGradient>
+                           </fill>
+                        </Rectangle>
+                        <Text fill="WHITE" layoutY="21.0" strokeType="OUTSIDE" strokeWidth="2.0" text="Enter Patient Information" textAlignment="CENTER" wrappingWidth="583.0">
+                           <font>
+                              <Font name="System Bold" size="20.0" />
+                           </font>
+                        </Text>
+                     </children>
+                  </Pane>
+                  <HBox prefHeight="20.0" prefWidth="570.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Patient ID " />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="29.0" prefWidth="400.0">
+                     <children>
+                        <TextField fx:id="patientID" prefHeight="26.0" prefWidth="583.0" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="570.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Name" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="firstName" prefHeight="26.0" prefWidth="291.5" promptText="First Name" />
+                        <TextField fx:id="lastName" prefHeight="26.0" prefWidth="291.5" promptText="Last Name" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="19.0" prefWidth="570.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="National Identification Number (IC)" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="29.0" prefWidth="400.0">
+                     <children>
+                        <TextField fx:id="nationalIDNumber" prefHeight="26.0" prefWidth="583.0" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Gender" wrappingWidth="75.40873336791992" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="25.0" prefWidth="570.0">
+                     <children>
+                        <RadioButton fx:id="maleTick" mnemonicParsing="false" prefHeight="18.0" prefWidth="141.0" text="Male" />
+                        <RadioButton fx:id="femaleTick" mnemonicParsing="false" text="Female" />
+                     </children>
+                     <padding>
+                        <Insets top="5.0" />
+                     </padding>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Date of Birth" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <DatePicker fx:id="dateOfBirth" prefHeight="26.0" prefWidth="583.0" promptText="DD/MM/YYYY" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Contact Number" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="contactNumber" prefHeight="26.0" prefWidth="583.0" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Emergency Contact Number" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="emergencyContact" prefHeight="26.0" prefWidth="583.0" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Address" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="streetAddress1" prefHeight="26.0" prefWidth="583.0" promptText="Street Address" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="streetAddress2" prefHeight="26.0" prefWidth="583.0" promptText="Street Address Line 2" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="17.0" prefWidth="200.0">
+                     <children>
+                        <TextField fx:id="city" prefHeight="26.0" prefWidth="291.5" promptText="City" />
+                        <TextField fx:id="region" prefHeight="26.0" prefWidth="291.5" promptText="Region" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="27.0" prefWidth="570.0">
+                     <children>
+                        <TextField fx:id="postal" prefHeight="26.0" prefWidth="291.5" promptText="Zip Code" />
+                        <TextField fx:id="country" prefHeight="26.0" prefWidth="291.5" promptText="Country" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="18.0" prefWidth="570.0">
+                     <children>
+                        <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Blood Type" wrappingWidth="100.8812255859375" />
+                     </children>
+                  </HBox>
+                  <HBox prefHeight="29.0" prefWidth="400.0" spacing="20.0">
+                     <children>
+                        <RadioButton fx:id="BGA" mnemonicParsing="false" text="Blood Group A" />
+                        <RadioButton fx:id="BGB" mnemonicParsing="false" text="Blood Group B" />
+                        <RadioButton fx:id="BGAB" mnemonicParsing="false" text="Blood Group AB" />
+                        <RadioButton fx:id="BGO" mnemonicParsing="false" text="Blood Group O" />
+                     </children>
+                  </HBox>
+                  <Pane prefHeight="60.0" prefWidth="460.0">
+                     <children>
+                        <Button fx:id="doneButton" layoutX="476.0" layoutY="11.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#ClckSave" prefHeight="30.0" prefWidth="80.0" style="-fx-background-color: #3096f0;" text="Done" textFill="WHITE">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                        <Button fx:id="cancelButton" layoutX="376.0" layoutY="11.0" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#ClckBack" prefHeight="30.0" prefWidth="80.0" style="-fx-background-color: #3096f0;" text="Cancel" textFill="WHITE">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Button>
+                     </children>
+                  </Pane>
+               </children>
+            </VBox>
+         </content>
+         <padding>
+            <Insets left="15.0" right="15.0" />
+         </padding>
+      </ScrollPane>
+   </children>
+   <padding>
+      <Insets left="50.0" />
+   </padding>
+</Pane>

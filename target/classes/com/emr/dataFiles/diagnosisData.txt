@@ -1,0 +1,5 @@
+2023-06-01;Mild headache, lasted for 2 hours;Headache;Dizziness, Nausea
+2023-06-02;Congestion in nasal passages, sore throat;Common Cold;Runny Nose, Sneezing
+2023-06-03;Abdominal pain, loss of appetite;Stomach Flu;Vomiting, Diarrhea
+2023-06-04;Limited mobility, difficulty walking;Sprained Ankle;Swelling, Pain
+2023-06-05;Redness and inflammation, triggered by allergen exposure;Allergic Reaction;Rash, Itching
